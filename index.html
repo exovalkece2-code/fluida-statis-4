@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fluida Statis - Fisika</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f7fb;
+      line-height: 1.6;
+    }
+    header {
+      background: #0d47a1;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #1565c0;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 25px;
+      margin: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0d47a1;
+    }
+    .rumus {
+      background: #e3f2fd;
+      padding: 15px;
+      border-left: 5px solid #1565c0;
+      margin: 15px 0;
+      font-size: 1.1em;
+    }
+    .contoh {
+      background: #f1f8e9;
+      padding: 15px;
+      border-left: 5px solid #689f38;
+      margin: 15px 0;
+    }
+    footer {
+      background: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    /* Animasi fluida */
+    .animasi {
+      width: 100%;
+      max-width: 300px;
+      height: 200px;
+      margin: 20px auto;
+      border: 3px solid #0d47a1;
+      border-radius: 10px;
+      position: relative;
+      overflow: hidden;
+      background: #bbdefb;
+    }
+    .air {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 30%;
+      background: #2196f3;
+      animation: naikTurun 4s infinite ease-in-out;
+    }
+    @keyframes naikTurun {
+      0% { height: 30%; }
+      50% { height: 70%; }
+      100% { height: 30%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Fluida Statis</h1>
+  <p>Materi Fisika SMA / Mahasiswa Pemula</p>
+</header>
+
+<nav>
+  <a href="#apersepsi">Apersepsi</a>
+  <a href="#pengertian">Pengertian</a>
+  <a href="#rumus">Rumus</a>
+  <a href="#contoh">Contoh Soal</a>
+  <a href="#animasi">Animasi</a>
+</nav>
+
+<section id="apersepsi">
+  <h2>Pengantar / Apersepsi</h2>
+  <p>
+    Pernahkah kamu menyelam di laut dan merasakan telinga semakin sakit saat menyelam lebih dalam?
+    Atau melihat kapal besar yang tetap terapung di air? Fenomena-fenomena tersebut berkaitan
+    dengan <b>fluida statis</b>, yaitu fluida yang berada dalam keadaan diam.
+  </p>
+</section>
+
+<section id="pengertian">
+  <h2>Pengertian Fluida Statis</h2>
+  <p>
+    Fluida statis adalah fluida (zat cair atau gas) yang berada dalam keadaan diam atau tidak
+    mengalami aliran. Kajian fluida statis meliputi tekanan hidrostatis, hukum Pascal, dan
+    prinsip Archimedes.
+  </p>
+</section>
+
+<section id="rumus">
+  <h2>Rumus-rumus Penting</h2>
+
+  <div class="rumus">
+    <b>1. Tekanan Hidrostatis</b><br>
+    P = ρ g h<br>
+    Keterangan:<br>
+    P = tekanan (Pa)<br>
+    ρ = massa jenis fluida (kg/m³)<br>
+    g = percepatan gravitasi (m/s²)<br>
+    h = kedalaman (m)
+  </div>
+
+  <div class="rumus">
+    <b>2. Hukum Pascal</b><br>
+    P₁ = P₂ atau F₁/A₁ = F₂/A₂
+  </div>
+
+  <div class="rumus">
+    <b>3. Hukum Archimedes</b><br>
+    F<sub>A</sub> = ρ g V
+  </div>
+</section>
+
+<section id="contoh">
+  <h2>Contoh Soal</h2>
+  <div class="contoh">
+    <p><b>Soal:</b> Sebuah benda berada di dalam air pada kedalaman 5 m.
+    Jika massa jenis air 1000 kg/m³ dan g = 10 m/s², tentukan tekanan hidrostatisnya!</p>
+    <p><b>Penyelesaian:</b><br>
+    P = ρ g h<br>
+    P = 1000 × 10 × 5 = 50.000 Pa</p>
+    <p><b>Jawaban:</b> Tekanan hidrostatis = 50.000 Pa</p>
+  </div>
+</section>
+
+<section id="animasi">
+  <h2>Animasi Fluida Statis</h2>
+  <p>Animasi berikut menggambarkan naik-turunnya permukaan air sebagai ilustrasi tekanan fluida.</p>
+  <div class="animasi">
+    <div class="air"></div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 - Website Pembelajaran Fisika | Fluida Statis</p>
+</footer>
+
+</body>
+</html>
